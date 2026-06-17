@@ -1,154 +1,564 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Enlighted Educational Services</title>
+    <meta name="description" content="Transform AI content into SEO-ready, human-sounding writing. Rewrite ChatGPT, Claude, or Gemini content to sound natural and human.">
+    <title>Enlighted Humanize AI - Transform AI Content to Human Writing</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,700;1,900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
-    <body>
-    <section class="header">
-        <nav>
-            <a href="index.html"><img src="images/new Enlighted.png"></a>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/new Enlighted.png" alt="Enlighted Logo">
+            </a>
             <div class="nav-links" id="navLinks">
                 <i class="fa fa-times" onclick="hideMenu()"></i>
                 <ul>
-                    <li><a href="index.html.html">HOME</a></li>
-                    <li><a href="about.html.html">ABOUT</a></li>
-                    <li><a href="services.html.html">SERVICES</a></li>
-                    <li><a href="blog.html.html">BLOG</a></li>
-                    <li><a href="contact.html.html">CONTACT</a></li>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="services.html">SERVICES</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                    <li><a href="#demo" class="cta-nav">Try Free</a></li>
                 </ul>
             </div>
             <i class="fa fa-bars" onclick="showMenu()"></i>
-        </nav>
-
-    <div class="text-box">
-            <h1>Enlighted Online Service!</h1>
-            <p>Embark on your educational journey with confidence, supported by Enlighted Online Educational Service.<br>Together, let's illuminate the path to academic success!</p>
-            <a href="" class="hero-btn">Visit Us To Know More</a>
         </div>
+    </nav>
 
-    </section>
-
-    <!------- services ------->
-
-<section class="services">
-    <h1>Support Services We Provide</h1>
-    <p>Are you ready to soar to new heights in your educational and professional endeavors? Look no further than Enlighted.</p>
-
-    <div class="row">
-        <div class="services-col">
-          <h3>Online Tutorials</h3>
-          <P>Are you ready to elevate your academic journey to new heights? Look no further! Join our dynamic online tutorial community designed exclusively for students like you, seeking excellence in their studies.</P>
-        </div>
-        <div class="services-col">
-        <h3>Research Paper/<br>Research Article</br></h3>
-          <P>Dive into the realm of knowledge with our captivating research papers and articles tailored for inquisitive minds like yours! 🎓
-
-            Unlock a treasure trove of scholarly insights, meticulously crafted to ignite your curiosity and deepen your understanding across diverse subjects. 🌐</P>
-    </div>
-        <div class="services-col">
-        <h3>Assignment Writing/<br>Essay Writing</br></h3>
-          <P>🌟 Excelling in Academics Made Effortless! 🌟
-
-            Struggling with your research paper, assignment, or essay? We've got you covered! Our dedicated team of expert writers is here to transform your academic challenges into triumphs.</P>
-    </div>
-    </div>
-    </section>
-
-    <!------ facilities ------>
-
-    <section class="support">
-        <h1>Our Support</h1>
-        <p>MASTER ASSISTANCE SERVICES</p>
-            <div class="row">
-                <div class="support-col">
-                    <img src="images/Research.jpg">
-                    <h3>Research Topic/Proposal</h3>
-                    <p>Honours Research Topic / Phd Proposal Writing Services “Research proposal is</p>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-sparkles"></i> Trusted by 50,000+ Writers Worldwide
+            </div>
+            <h1 class="hero-title">Transform AI Content into<br><span class="gradient-text">Human-Sounding Writing</span></h1>
+            <p class="hero-subtitle">Convert ChatGPT, Claude, or Gemini content into SEO-ready, natural writing that sounds like you. Perfect for students, SEO writers, and professionals.</p>
+            <div class="hero-buttons">
+                <a href="#demo" class="btn btn-primary">Start Humanizing Free</a>
+                <a href="#how-it-works" class="btn btn-secondary">See How It Works</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number">50K+</div>
+                    <div class="stat-label">Active Users</div>
                 </div>
-                <div class="support-col">
-                    <img src="images/e learning.jpg">
-                    <h3>E-Learning/Tutorials</h3>
-                    <p>Are you ready to elevate your academic journey to new heights? Look no further! Join our dynamic online tutorial community designed exclusively for students like you, seeking excellence in their studies.</p>
+                <div class="stat-item">
+                    <div class="stat-number">1M+</div>
+                    <div class="stat-label">Content Humanized</div>
                 </div>
-                <div class="support-col">
-                    <img src="images/assignment-writing.jpg">
-                    <h3>Assignment</h3>
-                    <p>Excelling in Academics Made Effortless! 🌟 Struggling with your research paper, assignment, or essay? We've got you covered! Our dedicated team of expert writers is here to transform your academic challenges into triumphs.</p>
+                <div class="stat-item">
+                    <div class="stat-number">99.9%</div>
+                    <div class="stat-label">Human Score</div>
                 </div>
             </div>
+        </div>
     </section>
 
-
-
-    <!------ testimonials------>
-
-<section class="testimonials">
-    <h1>Our Customer Portfolio</h1>
-    <h3>TESTIMONIALS</h3></p>
-
-    <div class="row">
-        <div class="testimonials-col">
-            <img src="images/graduate student.jpg">
-            <div>
-                <p>I had no time to write a literature review for my research. So i placed an order on this website, and I'm happy with that. Looks like everything complies with the requirements. Thanks!</p>
-                <h3>Thandiwe Xulu</h3>
-                <i class="fa fa-star"></i>
-                <i class="fa fa-star"></i>
-                <i class="fa fa-star"></i>
-                <i class="fa fa-star"></i>
-                <i class="fa fa-star"></i>
-                <i class="fa fa-star-half"></i>
+    <!-- AI Platforms Section -->
+    <section class="ai-platforms">
+        <div class="container">
+            <h2 class="section-title-small">Works with All Major AI Platforms</h2>
+            <div class="platforms-grid">
+                <div class="platform-card">
+                    <i class="fas fa-robot"></i>
+                    <h3>ChatGPT</h3>
+                    <p>Transform ChatGPT outputs into natural, human-like content</p>
+                </div>
+                <div class="platform-card">
+                    <i class="fas fa-brain"></i>
+                    <h3>Claude</h3>
+                    <p>Humanize Claude AI writing while maintaining quality</p>
+                </div>
+                <div class="platform-card">
+                    <i class="fas fa-gem"></i>
+                    <h3>Gemini</h3>
+                    <p>Convert Gemini content to sound more authentic</p>
+                </div>
+                <div class="platform-card">
+                    <i class="fas fa-plus-circle"></i>
+                    <h3>Any AI Tool</h3>
+                    <p>Works with content from any AI writing assistant</p>
+                </div>
             </div>
         </div>
-    <div class="testimonials-col">
-        <img src="images/man laughing.jpg">
-        <div>
-            <p>Excellent customer support! Coordination within each team met all our requirements as they provided detailed updates on the progress of the work. Gratitude to everyone who contributed their efforts and expertise to complete my work seamlessly.</p>
-            <h3>James Miller</h3>
-            <i class="fa fa-star"></i>
-            <i class="fa fa-star"></i>
-            <i class="fa fa-star"></i>
-            <i class="fa fa-star"></i>
-            <i class="fa fa-star"></i>
-            
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why Choose Enlighted Humanize AI?</h2>
+                <p class="section-subtitle">Transform your AI content with advanced humanization technology</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>SEO-Optimized Writing</h3>
+                    <p>Keep your keywords intact while improving readability. Our AI ensures your content ranks higher on search engines.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-check"></i>
+                    </div>
+                    <h3>Human-Like Tone</h3>
+                    <p>Transform robotic AI text into natural, conversational writing that sounds genuinely human and engaging.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Instant Results</h3>
+                    <p>Get humanized content in seconds. No waiting, no complicated processes. Just paste and transform.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Bypass AI Detection</h3>
+                    <p>Content passes major AI detectors like GPTZero, Turnitin, and Originality.ai with flying colors.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-book-reader"></i>
+                    </div>
+                    <h3>Improved Readability</h3>
+                    <p>Enhance sentence structure, flow, and clarity while maintaining your original message and intent.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Multi-Language Support</h3>
+                    <p>Humanize content in multiple languages while preserving cultural nuances and context.</p>
+                </div>
+            </div>
         </div>
-    </div>
-</div>
+    </section>
 
-</section>  
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">How It Works</h2>
+                <p class="section-subtitle">Transform AI content to human writing in 3 simple steps</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Paste Your AI Content</h3>
+                        <p>Copy content from ChatGPT, Claude, Gemini, or any AI tool and paste it into our editor.</p>
+                    </div>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Click Humanize</h3>
+                        <p>Our advanced AI analyzes and transforms your text to sound natural and human-like.</p>
+                    </div>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Publish with Confidence</h3>
+                        <p>Get SEO-optimized, human-sounding content ready to publish and rank.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<!--------- Call To Action --------->
+    <!-- Interactive Demo Section -->
+    <section class="demo-section" id="demo">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Try It Free Now</h2>
+                <p class="section-subtitle">Experience the power of AI humanization instantly</p>
+            </div>
+            <div class="demo-container">
+                <div class="demo-input">
+                    <div class="demo-header">
+                        <i class="fas fa-robot"></i>
+                        <h4>AI-Generated Content</h4>
+                    </div>
+                    <textarea id="aiInput" placeholder="Paste your AI-generated content here...
 
-<section class="cta">
-    <h1>Enroll For Our Various Online Setions<br>Anywhere From The World</h1>
-    <a href="" class="hero-btn">CONTACT US</a>
-</section>
+Example:
+In the contemporary digital landscape, artificial intelligence has emerged as a transformative force that is revolutionizing the way we approach content creation. The utilization of AI-powered tools has become increasingly prevalent among content creators, facilitating the generation of high-quality written material with unprecedented efficiency."></textarea>
+                    <button class="btn btn-primary" onclick="humanizeContent()">
+                        <i class="fas fa-wand-magic-sparkles"></i> Humanize Content
+                    </button>
+                </div>
+                <div class="demo-output">
+                    <div class="demo-header">
+                        <i class="fas fa-user"></i>
+                        <h4>Humanized Content</h4>
+                    </div>
+                    <textarea id="humanOutput" placeholder="Your humanized, SEO-ready content will appear here...
 
+Example Result:
+AI is changing how we create content today. More and more writers are using AI tools to help them write faster and better. These tools make it easier to produce great content without spending hours at your desk." readonly></textarea>
+                    <button class="btn btn-secondary" onclick="copyContent()">
+                        <i class="fas fa-copy"></i> Copy Text
+                    </button>
+                </div>
+            </div>
+            <div class="demo-features">
+                <div class="demo-feature">
+                    <i class="fas fa-check-circle"></i>
+                    <span>No Registration Required</span>
+                </div>
+                <div class="demo-feature">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Unlimited Free Trials</span>
+                </div>
+                <div class="demo-feature">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Instant Processing</span>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<!----------- HOME PAGE FOOTER------------------>
-<footer>
-    <h3>&copy; 2024 Enlighted. All rights reserved.</h3>
-</footer>
+    <!-- Use Cases Section -->
+    <section class="use-cases">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Perfect For Everyone</h2>
+                <p class="section-subtitle">Trusted by students, professionals, and content creators worldwide</p>
+            </div>
+            <div class="use-cases-grid">
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Students</h3>
+                    <p>Transform AI-assisted research and essays into authentic, natural-sounding academic writing that passes AI detection.</p>
+                    <ul class="use-case-benefits">
+                        <li><i class="fas fa-check"></i> Pass AI detectors</li>
+                        <li><i class="fas fa-check"></i> Improve writing quality</li>
+                        <li><i class="fas fa-check"></i> Save study time</li>
+                    </ul>
+                </div>
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-pen-fancy"></i>
+                    </div>
+                    <h3>SEO Writers</h3>
+                    <p>Create SEO-optimized content that ranks while maintaining natural readability and keyword integrity.</p>
+                    <ul class="use-case-benefits">
+                        <li><i class="fas fa-check"></i> Preserve keywords</li>
+                        <li><i class="fas fa-check"></i> Improve rankings</li>
+                        <li><i class="fas fa-check"></i> Scale content production</li>
+                    </ul>
+                </div>
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Professionals</h3>
+                    <p>Polish AI-generated business content, reports, and communications to sound more personal and professional.</p>
+                    <ul class="use-case-benefits">
+                        <li><i class="fas fa-check"></i> Professional tone</li>
+                        <li><i class="fas fa-check"></i> Save time</li>
+                        <li><i class="fas fa-check"></i> Maintain credibility</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
 
-    <!-------JavaScript for toggle Menu------->
+    <!-- Benefits Section -->
+    <section class="benefits">
+        <div class="container">
+            <div class="benefits-content">
+                <div class="benefits-text">
+                    <h2>Why Humanizing AI Content Matters</h2>
+                    <p class="lead">AI-generated content is powerful, but it often lacks the natural flow and authenticity that human readers expect.</p>
+                    <div class="benefit-list">
+                        <div class="benefit-item">
+                            <i class="fas fa-chart-line"></i>
+                            <div>
+                                <h4>Better Search Rankings</h4>
+                                <p>Search engines favor natural, human-written content. Humanized content ranks higher.</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-users"></i>
+                            <div>
+                                <h4>Higher Engagement</h4>
+                                <p>Readers connect better with content that sounds authentic and conversational.</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-trophy"></i>
+                            <div>
+                                <h4>Professional Credibility</h4>
+                                <p>Maintain your reputation with content that sounds genuinely human.</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Save Time</h4>
+                                <p>Use AI for speed, then humanize for quality - best of both worlds.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="benefits-visual">
+                    <div class="comparison-card">
+                        <div class="comparison-before">
+                            <h4><i class="fas fa-robot"></i> Before Humanizing</h4>
+                            <ul>
+                                <li>Robotic tone</li>
+                                <li>Repetitive patterns</li>
+                                <li>Detectable as AI</li>
+                                <li>Poor engagement</li>
+                            </ul>
+                        </div>
+                        <div class="comparison-arrow">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                        <div class="comparison-after">
+                            <h4><i class="fas fa-user-check"></i> After Humanizing</h4>
+                            <ul>
+                                <li>Natural tone</li>
+                                <li>Varied expressions</li>
+                                <li>Passes AI detection</li>
+                                <li>High engagement</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Our Users Say</h2>
+                <p class="section-subtitle">Join thousands of satisfied users worldwide</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"This tool is a game-changer for my SEO content. My articles now rank better and readers love the natural flow. Highly recommended!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Sarah Mitchell</h4>
+                            <span>SEO Content Writer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"As a student, this helps me refine my AI-assisted research into authentic academic writing. It's saved me countless hours!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>David Chen</h4>
+                            <span>Graduate Student</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Finally, a tool that makes AI content sound like it came from a real person. Perfect for my blog posts and client work."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Jessica Rodriguez</h4>
+                            <span>Freelance Writer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Transform Your AI Content?</h2>
+                <p>Join 50,000+ writers who trust Enlighted Humanize AI for their content needs</p>
+                <div class="cta-buttons">
+                    <a href="#demo" class="btn btn-primary btn-large">Start Humanizing Free</a>
+                    <a href="contact.html" class="btn btn-secondary btn-large">Contact Sales</a>
+                </div>
+                <p class="cta-note">No credit card required. Start transforming content in seconds.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <img src="images/new Enlighted.png" alt="Enlighted Logo" class="footer-logo">
+                    <p>Transform AI content into human-sounding, SEO-ready writing that ranks and engages.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#demo">Try Free</a></li>
+                        <li><a href="services.html">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Enlighted Humanize AI. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
     <script>
-    
-    var navLinks = document.getElementById("navLinks")
+        // Mobile Menu Toggle
+        var navLinks = document.getElementById("navLinks");
 
-    function showMenu(){
-        navLinks.style.right = "0";
-    }
-    function hideMenu(){
-        navLinks.style.right = "-200px";
-    }
+        function showMenu() {
+            navLinks.style.right = "0";
+        }
 
+        function hideMenu() {
+            navLinks.style.right = "-250px";
+        }
+
+        // Demo Functionality
+        function humanizeContent() {
+            const input = document.getElementById('aiInput').value;
+            const output = document.getElementById('humanOutput');
+
+            if (input.trim() === '') {
+                alert('Please paste some AI-generated content first!');
+                return;
+            }
+
+            // Simulate humanization process
+            output.value = 'Processing your content...';
+
+            setTimeout(() => {
+                // This is a demo - in production, this would call your API
+                const humanized = humanizeText(input);
+                output.value = humanized;
+            }, 1500);
+        }
+
+        function humanizeText(text) {
+            // Demo transformation logic
+            let humanized = text
+                .replace(/In the contemporary/g, 'In today\'s')
+                .replace(/digital landscape/g, 'digital world')
+                .replace(/artificial intelligence has emerged as a transformative force/g, 'AI is changing everything')
+                .replace(/revolutionizing the way we approach/g, 'changing how we handle')
+                .replace(/The utilization of/g, 'Using')
+                .replace(/has become increasingly prevalent/g, 'is becoming more common')
+                .replace(/facilitating the generation of/g, 'helping create')
+                .replace(/with unprecedented efficiency/g, 'faster than ever before')
+                .replace(/high-quality written material/g, 'great content');
+
+            return humanized || "Your humanized content will appear here. This is a demo - the actual service would provide more sophisticated humanization.";
+        }
+
+        function copyContent() {
+            const output = document.getElementById('humanOutput');
+            if (output.value.trim() === '') {
+                alert('Please humanize some content first!');
+                return;
+            }
+            output.select();
+            document.execCommand('copy');
+            alert('Content copied to clipboard!');
+        }
+
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    hideMenu();
+                }
+            });
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
     </script>
-
 </body>
 </html>
-
